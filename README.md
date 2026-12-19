@@ -1,96 +1,46 @@
-<div align="center">
+<img src="./assets/sky.svg" alt="A star chart where each star is one of my projects, grouped into four constellations: AI and security, fintech, mobile, and web" width="100%" />
 
-<img src="./assets/header.svg" alt="Sultan Zhalifunnas, software engineer intern and cyber security student" width="100%" />
+Hi, I'm Sultan. I study Informatics at President University with a focus on cyber security, and I'll graduate in December 2027. These days I'm a software engineer intern at Kementerian PANRB. After hours I build things for the web, for phones, and lately with AI, usually from the database all the way to the UI.
 
-[![Portfolio](https://img.shields.io/badge/sultanzhalifunnas.pages.dev-000?style=for-the-badge&logo=cloudflare&logoColor=F38020)](https://sultanzhalifunnas.pages.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sultanzhalifunnasmusyaffa)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sultanzhalifunnasmusyaffa@gmail.com)
-[![CV](https://img.shields.io/badge/CV-PDF-555?style=for-the-badge&logo=readdotcv&logoColor=white)](https://sultanzhalifunnas.pages.dev/Sultan_CV.pdf)
+I'm open to part-time or remote work now, and full-time after I graduate. I live in Cikarang, Bekasi.
 
-</div>
+[sultanzhalifunnas.pages.dev](https://sultanzhalifunnas.pages.dev) · [LinkedIn](https://linkedin.com/in/sultanzhalifunnasmusyaffa) · [email](mailto:sultanzhalifunnasmusyaffa@gmail.com) · [CV (PDF)](https://sultanzhalifunnas.pages.dev/Sultan_CV.pdf)
 
-```ts
-const sultan = {
-  studying:   "Informatics (Cyber Security) @ President University, graduating Dec 2027",
-  working:    "Software Engineer Intern @ Kementerian PANRB",
-  building:   ["web", "mobile", "AI"],          // side projects, end to end
-  daily:      ["Next.js", "TypeScript", "Python (FastAPI)", "Flutter", "Kotlin"],
-  learning:   ["backend", "web scraping", "LLMs inside normal apps"],
-  basedIn:    "Cikarang, Bekasi 🇮🇩",
-  openTo:     "part-time / remote now, full-time after Dec 2027",
-};
-```
+<br>
 
-### 🛰️ Now &nbsp;<sub><sup>Dec 2026</sup></sub>
+### The chart, in words
 
-- 🏛️ Interning as a software engineer at **Kementerian PANRB**
-- 📱 Shipped **[Streaky](https://github.com/SultanZhalifa/Streaky)**, my first native Apple app: SwiftUI + SwiftData, with interactive Home Screen widgets
-- 🐛 **[PestGuard AI](https://pestguard-ai.vercel.app/login)** was selected for Kawan Lama Group's AI Open Innovation Challenge 2026
-- 🎮 **[Sultan Arcade](https://sultan-arcade.pages.dev)** is live: ten mini games with weekly leaderboards and online multiplayer
+**AI & security**
 
-&nbsp;
+- [PestGuard AI](https://pestguard-ai.vercel.app/login): spots pests in warehouse camera feeds in real time, sends alerts, and has a Gemini RAG assistant. Selected for Kawan Lama Group's AI Open Innovation Challenge 2026. Source is private. <sub>`Python` `FastAPI` `YOLO11` `OpenCV` `React`</sub>
+- [SRMAudit](https://github.com/SultanZhalifa/srmaudit-octave-allegro): security risk assessment based on OCTAVE Allegro, runs on Supabase or fully offline in the browser. <sub>`TypeScript` `Vite` `IndexedDB`</sub>
+- [SaringSini](https://github.com/SultanZhalifa/SaringSini): checks hoaxes forwarded in family group chats, from text, images or voice notes. Built for #JuaraVibeCoding 2026. <sub>`Node.js` `Gemini` `PWA`</sub>
+- [FounderIQ](https://github.com/SultanZhalifa/FounderIQ) ([live](https://founderiq.vercel.app)): pressure-tests a startup idea, then drafts a business model canvas and a pitch. <sub>`Next.js` `Claude API`</sub>
 
-## 🚀 Featured Projects
+**Fintech**
 
-#### 🤖 AI & Security
+- [AstraPay Naik Kelas](https://github.com/SultanZhalifa/naik-kelas): explainable credit scoring that turns QRIS transaction history into tiered micro-loans. AstraPay Hackathon 2026. <sub>`Next.js` `TypeScript` `Vitest`</sub>
+- [OBSIDIAN](https://github.com/SultanZhalifa/Obsidian): crypto paper-trading terminal on live Binance data, with indicators computed server-side, RBAC and audit logs. <sub>`Next.js` `TimescaleDB` `WebSocket`</sub>
+- [FinTrack AI](https://github.com/SultanZhalifa/fintrack-ai) ([live](https://financetrackersultan.vercel.app)): local-first money tracker with budgets and forecasts. <sub>`React` `Chart.js` `Gemini`</sub>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**PestGuard AI**](https://pestguard-ai.vercel.app/login) · live | Real-time warehouse pest detection with alerts and a Gemini RAG assistant. Selected for Kawan Lama Group's AI Open Innovation Challenge 2026. Source is private | `Python` `FastAPI` `YOLO11` `OpenCV` `Gemini` `React` |
-| [**SRMAudit**](https://github.com/SultanZhalifa/srmaudit-octave-allegro) | Security risk assessment platform based on OCTAVE Allegro, works with Supabase or fully offline | `TypeScript` `Vite` `Supabase` `IndexedDB` |
-| [**SaringSini**](https://github.com/SultanZhalifa/SaringSini) | Hoax checker for family group chats (text, image, voice). Built for #JuaraVibeCoding 2026 | `Node.js` `Gemini` `PWA` `Docker` |
-| [**FounderIQ**](https://github.com/SultanZhalifa/FounderIQ) · [live](https://founderiq.vercel.app) | AI tool to validate startup ideas, generate a business model canvas and pitch drafts | `Next.js` `TypeScript` `Claude API` `Zustand` |
+**Mobile & native**
 
-#### 💸 Fintech
+- [Streaky](https://github.com/SultanZhalifa/Streaky): habit tracker for iPhone and Mac from one codebase, with interactive Home Screen widgets. My newest one. <sub>`SwiftUI` `SwiftData` `WidgetKit`</sub>
+- [MiniBookLibrary](https://github.com/SultanZhalifa/MiniBookLibrary): offline-first Android book manager, 51 automated tests and CI. <sub>`Kotlin` `Room` `MockK`</sub>
+- [Duitku](https://github.com/SultanZhalifa/Duitku) ([live](https://sultanzhalifa.github.io/Duitku/)): offline expense tracker for Android, iOS and web. <sub>`Flutter`</sub>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**AstraPay Naik Kelas**](https://github.com/SultanZhalifa/naik-kelas) | Explainable alternative credit scoring that turns QRIS transaction history into tiered micro-loans. AstraPay Hackathon 2026 | `Next.js` `TypeScript` `Tailwind` `Vitest` |
-| [**OBSIDIAN**](https://github.com/SultanZhalifa/Obsidian) | Crypto paper-trading terminal on live Binance data, indicators computed server-side, with auth, RBAC and audit logs | `Next.js` `TypeScript` `TimescaleDB` `WebSocket` `Drizzle` |
-| [**FinTrack AI**](https://github.com/SultanZhalifa/fintrack-ai) · [live](https://financetrackersultan.vercel.app) | Local-first personal finance tracker with budgets, forecasts and AI insights | `React` `Chart.js` `Gemini` |
+**Web**
 
-#### 📱 Mobile & Native
+- [Sultan Arcade](https://sultan-arcade.pages.dev): ten small browser games with weekly leaderboards. Chess and four others play online, with the server as referee. Source is private. <sub>`Cloudflare Workers` `Durable Objects` `Supabase`</sub>
+- [DevLog](https://github.com/SultanZhalifa/devlog) ([live](https://devlog-sultanzhalifa.vercel.app)): a daily dev log with a streak heatmap. <sub>`Next.js` `Prisma` `PostgreSQL`</sub>
+- [Portfolio](https://github.com/SultanZhalifa/portfolio) ([live](https://sultanzhalifunnas.pages.dev)): where the longer write-ups live. <sub>`React` `Framer Motion`</sub>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Streaky**](https://github.com/SultanZhalifa/Streaky) · new | Habit tracker for iPhone and Mac from one codebase, with streaks, Swift Charts stats and interactive widgets | `Swift` `SwiftUI` `SwiftData` `WidgetKit` |
-| [**MiniBookLibrary**](https://github.com/SultanZhalifa/MiniBookLibrary) | Offline-first Android book manager with 51 automated tests and CI | `Kotlin` `MVVM` `Room` `JUnit` `MockK` |
-| [**Duitku**](https://github.com/SultanZhalifa/Duitku) · [live](https://sultanzhalifa.github.io/Duitku/) | Offline expense tracker for Android, iOS and web | `Dart` `Flutter` |
+<br>
 
-#### 🌐 Web & Fun
+### What I reach for
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Sultan Arcade**](https://sultan-arcade.pages.dev) · live | Ten browser mini games with weekly leaderboards; chess and four other games can be played online with the server as referee. Source is private | `JavaScript` `Cloudflare Workers` `Durable Objects` `Supabase` `PWA` |
-| [**DevLog**](https://github.com/SultanZhalifa/devlog) · [live](https://devlog-sultanzhalifa.vercel.app) | Daily dev log with streak heatmap, OAuth and simple analytics | `Next.js` `TypeScript` `Prisma` `PostgreSQL` |
-| [**Portfolio**](https://github.com/SultanZhalifa/portfolio) · [live](https://sultanzhalifunnas.pages.dev) | My personal site with project case studies, experience and certifications | `React` `Vite` `Framer Motion` |
+Most days it's **TypeScript** with Next.js, or **Python** with FastAPI. For apps, **Kotlin**, **Flutter**, and now **Swift**. Data goes in Postgres or Supabase, things ship on Cloudflare or Vercel. Right now I'm learning more backend, web scraping, and how to put LLMs into normal apps properly.
 
-&nbsp;
+<br>
 
-## 🧰 Tech Stack
-
-<table>
-<tr><td><b>Languages</b></td><td>
-<img src="https://skillicons.dev/icons?i=ts,js,python,kotlin,dart,swift,java&perline=10" alt="TypeScript, JavaScript, Python, Kotlin, Dart, Swift, Java" />
-</td></tr>
-<tr><td><b>Frameworks</b></td><td>
-<img src="https://skillicons.dev/icons?i=nextjs,react,fastapi,flutter,vite,tailwind,nodejs&perline=10" alt="Next.js, React, FastAPI, Flutter, Vite, Tailwind, Node.js" />
-</td></tr>
-<tr><td><b>AI / ML</b></td><td>
-
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![YOLO11](https://img.shields.io/badge/YOLO11-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-</td></tr>
-<tr><td><b>Data & Infra</b></td><td>
-<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,docker,cloudflare,vercel,githubactions&perline=10" alt="PostgreSQL, Supabase, Prisma, Docker, Cloudflare, Vercel, GitHub Actions" />
-</td></tr>
-</table>
-
-&nbsp;
-
-<div align="center">
-<sub>☄️ Currently orbiting around Cikarang · Always happy to talk about security, AI or side projects</sub>
-</div>
+<sub>The chart at the top is a plain SVG in this repo. No widgets, no stats cards.</sub>
