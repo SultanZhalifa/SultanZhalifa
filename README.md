@@ -26,14 +26,14 @@ I'm open to part-time or remote work now, and full-time after I graduate. I live
 **Mobile & native**
 
 - [Streaky](https://github.com/SultanZhalifa/Streaky): habit tracker for iPhone and Mac from one codebase, with interactive Home Screen widgets. My newest one. <sub>`SwiftUI` `SwiftData` `WidgetKit`</sub>
-- [MiniBookLibrary](https://github.com/SultanZhalifa/MiniBookLibrary): offline-first Android book manager, 51 automated tests and CI. <sub>`Kotlin` `Room` `MockK`</sub>
+- [MiniBookLibrary](https://github.com/SultanZhalifa/MiniBookLibrary): offline-first Android book manager, 89 automated tests and CI. <sub>`Kotlin` `Room` `MockK`</sub>
 - [Duitku](https://github.com/SultanZhalifa/Duitku) ([live](https://sultanzhalifa.github.io/Duitku/)): offline expense tracker for Android, iOS and web. <sub>`Flutter`</sub>
 
 **Web**
 
-- [Sultan Arcade](https://sultan-arcade.pages.dev): ten small browser games with weekly leaderboards. Chess and four others play online, with the server as referee. Source is private. <sub>`Cloudflare Workers` `Durable Objects` `Supabase`</sub>
+- [Sultan Arcade](https://sultan-arcade.pages.dev): eleven small browser games with weekly leaderboards. Chess and the other two-player games also run online, with the server as referee. Source is private. <sub>`Cloudflare Workers` `Durable Objects` `Supabase`</sub>
 - [DevLog](https://github.com/SultanZhalifa/devlog) ([live](https://devlog-sultanzhalifa.vercel.app)): a daily dev log with a streak heatmap. <sub>`Next.js` `Prisma` `PostgreSQL`</sub>
-- [Portfolio](https://github.com/SultanZhalifa/portfolio) ([live](https://sultanzhalifunnas.pages.dev)): where the longer write-ups live. <sub>`React` `Framer Motion`</sub>
+- [Portfolio](https://github.com/SultanZhalifa/portfolio) ([live](https://sultanzhalifunnas.pages.dev)): where the longer write-ups live. <sub>`React` `Vite` `three.js`</sub>
 
 <br>
 
