@@ -12,7 +12,7 @@ I'm open to part-time or remote work now, and full-time after I graduate. I live
 
 **AI & security**
 
-- [PestGuard AI](https://pestguard-ai.vercel.app/login): spots pests in warehouse camera feeds in real time, sends alerts, and has a Gemini RAG assistant. Selected for Kawan Lama Group's AI Open Innovation Challenge 2026. Source is private. <sub>`Python` `FastAPI` `YOLO11` `OpenCV` `React`</sub>
+- [PestGuard AI](https://pestguard-ai.vercel.app/login): spots pests in warehouse camera feeds in real time, sends alerts, and has a Gemini RAG assistant. Built for Kawan Lama Group's AI Open Innovation Challenge 2026. Source is private. <sub>`Python` `FastAPI` `YOLO11` `OpenCV` `React`</sub>
 - [SRMAudit](https://github.com/SultanZhalifa/srmaudit-octave-allegro): security risk assessment based on OCTAVE Allegro, runs on Supabase or fully offline in the browser. <sub>`TypeScript` `Vite` `IndexedDB`</sub>
 - [SaringSini](https://github.com/SultanZhalifa/SaringSini): checks hoaxes forwarded in family group chats, from text, images or voice notes. Built for #JuaraVibeCoding 2026. <sub>`Node.js` `Gemini` `PWA`</sub>
 - [FounderIQ](https://github.com/SultanZhalifa/FounderIQ) ([live](https://founderiq.vercel.app)): pressure-tests a startup idea, then drafts a business model canvas and a pitch. <sub>`Next.js` `Claude API`</sub>
